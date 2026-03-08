@@ -1,0 +1,153 @@
+.era-exhibit-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.era-exhibit-window {
+  width: 100%;
+  max-width: 680px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 4px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.8);
+  animation: windowOpen 0.3s ease-out;
+}
+
+@keyframes windowOpen {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Loading screen */
+.era-loading {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.loading-title {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.loading-bar-outer {
+  width: 80%;
+  height: 24px;
+  border: 3px inset #888;
+  background: #333;
+  border-radius: 2px;
+}
+
+.loading-bar-inner {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.loading-percent {
+  font-size: 14px;
+  font-family: monospace;
+}
+
+.modem-text {
+  font-size: 12px;
+  font-family: monospace;
+  opacity: 0.7;
+  text-align: center;
+}
+
+/* Blink effect for table era */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.blink-text {
+  animation: blink 1s step-end infinite;
+}
+
+/* Flash spin */
+@keyframes flashSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.flash-spin {
+  font-size: 48px;
+  animation: flashSpin 2s linear infinite;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.flash-logo {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Early web */
+.exhibit-early-web {
+  padding: 16px;
+}
+
+.ew-header h1 {
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+.ew-section {
+  margin-bottom: 12px;
+}
+
+.ew-section h2 {
+  font-size: 16px;
+  text-decoration: underline;
+}
+
+.ew-footer {
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+/* Flash era */
+.exhibit-flash-era {
+  padding: 20px;
+}
+
+/* Web 2.0 */
+.exhibit-web2 {
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+/* Flat era */
+.exhibit-flat {
+  overflow: hidden;
+}
+
+.flat-hero h1 {
+  margin: 0 0 12px;
+}
+
+/* Scrollbar for exhibit window */
+.era-exhibit-window::-webkit-scrollbar {
+  width: 8px;
+}
+
+.era-exhibit-window::-webkit-scrollbar-track {
+  background: rgba(0,0,0,0.2);
+}
+
+.era-exhibit-window::-webkit-scrollbar-thumb {
+  background: rgba(128,128,128,0.6);
+  border-radius: 4px;
+}
